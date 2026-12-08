@@ -65,8 +65,6 @@ FireWatch/
 │   │   └── vite.config.ts
 │   ├── docker-compose.yml
 │   └── start-system-FIXED.bat
-├── NFPA_1582_THRESHOLD_VERIFICATION.md
-├── REDIS_CACHE_IMPLEMENTATION.md
 └── README.md
 ```
 
@@ -254,10 +252,6 @@ npm run type-check
 npm run lint
 ```
 
-## Additional Notes
-
-- [NFPA 1582 Threshold Verification](NFPA_1582_THRESHOLD_VERIFICATION.md)
-- [Redis Cache Implementation](REDIS_CACHE_IMPLEMENTATION.md)
 
 ## License
 
