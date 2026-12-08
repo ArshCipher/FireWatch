@@ -63,8 +63,7 @@ FireWatch/
 │   │   │   └── App.tsx
 │   │   ├── package.json
 │   │   └── vite.config.ts
-│   ├── docker-compose.yml
-│   └── start-system-FIXED.bat
+│   └── docker-compose.yml
 └── README.md
 ```
 
@@ -104,13 +103,7 @@ npm install
 npm run dev
 ```
 
-### 4. Windows All-in-One Script
-```cmd
-cd firefighter-mern-stack
-start-system-FIXED.bat
-```
-
-### 5. Docker Compose
+### 4. Docker Compose
 ```bash
 cd firefighter-mern-stack
 docker-compose up -d
